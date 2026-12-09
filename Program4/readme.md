@@ -1,36 +1,27 @@
 # Program 4 – Curve Fitting by Method of Least Squares
 
-## Aim
-To fit linear, quadratic, exponential, and power curves to datasets using the **Method of Least Squares** and evaluate how well each curve fits the data using the coefficient of determination (R²).
+## Theory
 
-## Description
-This program demonstrates different curve-fitting techniques using Python. It generates sample datasets with some random noise, fits the appropriate mathematical curve to each dataset, and compares the original data with the fitted curves.
+The Method of Least Squares is used to find the best-fitting curve for a given set of data points by minimizing the sum of the squares of the differences between actual and predicted values.
 
-The program covers four types of curve fitting:
+In this program, four types of curve fitting are performed:
 
-1. **Linear Curve Fitting:** Fits a straight line using the least-squares normal equations.
+1. **Linear Curve Fitting:** Fits a straight-line equation of the form \(y = mx + c\) using the normal equations.
 2. **Quadratic Curve Fitting:** Fits a second-degree polynomial using `numpy.polyfit()`.
-3. **Exponential Curve Fitting:** Uses logarithmic transformation to convert the exponential equation into a linear form before fitting.
-4. **Power Curve Fitting:** Uses logarithmic transformation of both variables to estimate the parameters of a power equation.
+3. **Exponential Curve Fitting:** Fits an exponential equation by applying logarithmic transformation to the data.
+4. **Power Curve Fitting:** Fits a power equation by taking logarithms of both the x and y values.
 
-The R² value is calculated for every fitted curve to measure how well it represents the given data.
+The goodness of fit is evaluated using the R² (coefficient of determination) value. A higher R² value indicates that the fitted curve explains the data more effectively.
 
-## Libraries Used
-- NumPy
-- Matplotlib
+## What I Learned
 
-## Visualizations
-The program displays a 2×2 subplot containing the original data points and their fitted curves for all four methods. It also shows residual lines for the linear fit.
+- How to apply the Method of Least Squares for fitting different types of curves.
+- How to calculate the coefficients of linear and polynomial equations.
+- How logarithmic transformations help in fitting exponential and power curves.
+- How to calculate and interpret the R² value to evaluate a curve's accuracy.
+- How to visualize original data points and fitted curves using Matplotlib.
+- How residuals help in understanding the difference between actual and predicted values.
 
-## Output
-- Fitted equations for linear, quadratic, exponential, and power curves.
-- R² values for each curve.
-- A combined visualization comparing the original datasets with their fitted curves.
+## Prompts Used
 
-## How to Run
-1. Open `Lab_Pgm_4(1).ipynb` in Jupyter Notebook or Google Colab.
-2. Run the cells in sequence.
-3. View the calculated equations, R² values, and plots.
-
-## File
-[Lab_Pgm_4(1).ipynb](./Lab_Pgm_4(1).ipynb)
+No AI prompts were recorded in the notebook for this program.
